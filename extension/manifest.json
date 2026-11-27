@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Kitten4 Agent Bridge",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "让任意 AI Agent 通过本地桥接读取与操控编程猫 Kitten4 编辑器（支持多浏览器共存）",
   "minimum_chrome_version": "116",
   "permissions": [

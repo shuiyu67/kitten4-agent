@@ -8,7 +8,7 @@
 Agent  ──MCP / HTTP──▶  本地桥 127.0.0.1:8765/8766  ──WS──▶  浏览器扩展  ──▶  Kitten4 页面
 ```
 
-**当前版本 `v0.2.0`** · MIT License · 已实测 Edge 158 / Windows
+**当前版本 `v0.3.0`** · MIT License · 已实测 Edge 158 / Windows
 
 **GitHub** https://github.com/shuiyu67/kitten4-agent ｜ **Gitee** https://gitee.com/shuiyu1123/kitten4-agent
 
@@ -39,7 +39,7 @@ kitten4-agent/
 │     ├─ inject-main.js  MAIN world：Blockly 读写、网络钩子
 │     └─ popup.html/js   状态面板 + 一键自检
 ├─ bridge/
-│  ├─ kitten_bridge.py   WS(8765) + HTTP(8766) + 22 个工具
+│  ├─ kitten_bridge.py   WS(8765) + HTTP(8766) + 24 个工具
 │  └─ mcp_server.py      MCP stdio server（任何支持 MCP 的 agent 直接接）
 ├─ SKILL.md              给 agent 读的操作手册（含实测踩过的坑）
 ├─ browser.py            常驻调试浏览器的启停/重载
@@ -102,13 +102,15 @@ curl -X POST http://127.0.0.1:8766/call \
 
 ---
 
-## 工具列表（22 个）
+## 工具列表（24 个）
 
 | 工具 | 路由 | 说明 |
 |---|---|---|
 | `kitten_status` | `bridge.status` | 桥状态：在线浏览器连接列表（cid/tabs）、活跃连接、调用次数 |
 | `kitten_open` | `tab.open` | 新开 Kitten4 标签页 |
 | `kitten_tabs` | `tab.list` | 列出所有 Kitten4 标签页 |
+| `kitten_reload` | `tab.reload` | 刷新标签页并等待 content script 重新就绪（`status=complete` + `ping` 通）。装/重载扩展后通道断了就用这个 |
+| `kitten_probe` | `tab.probe` | 只读探测 content script 是否存活，不刷新不改状态 |
 | `kitten_page_state` | `page.state` | 页面概况：URL、积木数、画布位置、视口、DPR |
 | `kitten_caps` | `main.caps` | 能力探测：Blockly 是否存在、workspace API、SVG 积木数、测试钩子 |
 | `kitten_blocks` | `main.blockly.blocks` | 读取积木。`source=auto` 优先走 workspace API，失败退回解析 SVG DOM；`flyout` 读积木栏 |

@@ -31,6 +31,10 @@ TOOLS: dict[str, dict[str, Any]] = {
                           args={}),
     "kitten_open": dict(route="tab.open", desc="新开 Kitten4 标签页", args={"url": "可选，默认 https://kitten4.codemao.cn/"}),
     "kitten_tabs": dict(route="tab.list", desc="列出所有 Kitten4 标签页", args={}),
+    "kitten_reload": dict(route="tab.reload", desc="刷新标签页并等待 content script 重新就绪。装/重载扩展后页面通道会断，用这个修",
+                           args={"tabId": "可选，不填用当前目标标签", "hard": "true=绕过缓存", "wait": "默认 true，等页面加载完且 content script 能 ping 通", "timeout": "等待上限毫秒，默认 40000"}),
+    "kitten_probe": dict(route="tab.probe", desc="探测标签页的 content script 是否还活着（不刷新、不改任何状态）",
+                         args={"tabId": "可选，不填用当前目标标签"}),
 
     "kitten_page_state": dict(route="page.state", desc="页面概况：URL、积木数、画布位置、视口、DPR", args={}),
     "kitten_caps": dict(route="main.caps", desc="能力探测：Blockly 是否存在、workspace API、SVG 积木数、测试钩子", args={}),

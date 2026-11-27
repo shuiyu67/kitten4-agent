@@ -136,7 +136,7 @@ def handle(req: dict) -> None:
         send({"jsonrpc": "2.0", "id": mid, "result": {
             "protocolVersion": params.get("protocolVersion", "2025-03-26"),
             "capabilities": {"tools": {"listChanged": False}},
-            "serverInfo": {"name": "kitten4-agent", "version": "0.2.0"},
+            "serverInfo": {"name": "kitten4-agent", "version": "0.3.0"},
         }})
         return
 

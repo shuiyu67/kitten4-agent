@@ -13,6 +13,24 @@
 
 ---
 
+## [0.3.0] - 2026-11-27
+
+### 新增
+
+- **`kitten_reload`（`tab.reload`）**：刷新标签页并轮询等待 content script 重新就绪（`status=complete` + `ping` 通），返回 `{reloaded, status, contentAlive, ms, tries}`。解决「装/重载扩展后页面通道断裂」这个反复出现的问题——以前必须人工按 F5
+- **`kitten_probe`（`tab.probe`）**：只读探测 content script 是否存活，不刷新、不改任何状态
+- content script 新增 `ping` 本地方法，供就绪检测
+
+### 修复
+
+- 扩展重载后 `Receiving end does not exist` 无法自愈：现在一条 `kitten_reload` 就能修好，实测 577ms 恢复
+
+### 说明
+
+- 工具总数 22 → 24
+
+---
+
 ## [0.2.0] - 2026-11-27
 
 ### 新增

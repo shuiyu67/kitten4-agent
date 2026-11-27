@@ -103,6 +103,9 @@
 
   /* ---------------- 命令表 ---------------- */
   var local = {
+    'ping': function () {
+      return { ok: true, v: 1, t: Date.now(), ready: document.readyState };
+    },
     'page.state': function () {
       var blocks = document.querySelectorAll('g.blocklyDraggable').length;
       var canvas = document.querySelector('canvas');

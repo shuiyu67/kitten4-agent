@@ -5,7 +5,7 @@
 'use strict';
 
 const BRIDGE_WS = 'ws://127.0.0.1:8765/ws';
-const VERSION = '0.2.0';
+const VERSION = '0.3.0';
 const RECONNECT_MIN = 800;
 const RECONNECT_MAX = 8000;
 
@@ -175,6 +175,40 @@ async function dispatch(tool, args) {
     const id = await pickTab(args);
     await chrome.tabs.update(id, { active: true });
     return { tabId: id };
+  }
+  if (tool === 'tab.probe') {
+    const id = await pickTab(args);
+    try {
+      const r = await chrome.tabs.sendMessage(id, { __k4: 1, cmd: { method: 'ping', params: {} } });
+      return { tabId: id, alive: !!(r && r.ok), detail: r };
+    } catch (e) {
+      return { tabId: id, alive: false, error: String(e && e.message || e) };
+    }
+  }
+  if (tool === 'tab.reload') {
+    const id = await pickTab(args);
+    const timeout = Number(args.timeout || 40000);
+    await chrome.tabs.reload(id, { bypassCache: !!args.hard });
+    if (args.wait === false) return { tabId: id, reloaded: true, waited: false };
+    // 轮询：标签 status=complete 且 content script 的 ping 能通
+    const t0 = Date.now();
+    let alive = false, status = 'loading', tries = 0;
+    while (Date.now() - t0 < timeout) {
+      await new Promise(r => setTimeout(r, 400));
+      tries++;
+      try {
+        const t = await chrome.tabs.get(id);
+        status = t.status;
+      } catch (e) { break; }
+      if (status !== 'complete') continue;
+      try {
+        const r = await chrome.tabs.sendMessage(id, { __k4: 1, cmd: { method: 'ping', params: {} } });
+        if (r && r.ok) { alive = true; break; }
+      } catch (e) { /* content script 还没注入好 */ }
+    }
+    const tab = await chrome.tabs.get(id);
+    return { tabId: id, reloaded: true, status, contentAlive: alive,
+             ms: Date.now() - t0, tries, url: tab.url };
   }
 
   const tabId = await pickTab(args);
