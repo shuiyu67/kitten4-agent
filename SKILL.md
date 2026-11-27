@@ -111,6 +111,8 @@ MCP 客户端配置（Claude Code / Cursor / Cline / WorkBuddy 通用）：
 |---|---|---|
 | `kitten_status` | 桥与扩展连通性 | — |
 | `kitten_open` / `kitten_tabs` | 新开 / 列出 Kitten4 标签 | `url` |
+| `kitten_reload` | **刷新页面并等 content script 就绪**。通道报 `Receiving end does not exist` 时第一个该试的 | `tabId`, `wait`, `timeout` |
+| `kitten_probe` | 探测 content script 存活（只读，不改状态） | `tabId` |
 | `kitten_caps` | 能力探测：Blockly 是否存在、workspace API、SVG 积木数 | — |
 | `kitten_page_state` | URL、积木数、画布矩形、视口、DPR | — |
 | `kitten_blocks` | **读积木**，返回 `id/type/text/rect/parentId` | `source`: auto｜dom｜flyout |
