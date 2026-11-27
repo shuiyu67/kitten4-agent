@@ -10,6 +10,8 @@ Agent  ──MCP / HTTP──▶  本地桥 127.0.0.1:8765/8766  ──WS──�
 
 **当前版本 `v0.2.0`** · MIT License · 已实测 Edge 158 / Windows
 
+**GitHub** https://github.com/shuiyu67/kitten4-agent ｜ **Gitee** https://gitee.com/shuiyu1123/kitten4-agent
+
 > 非官方项目。与编程猫 / 点猫科技无关联。请自行遵守目标平台的服务条款，仅在自己的作品上使用。
 
 ---
