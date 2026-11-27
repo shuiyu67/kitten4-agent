@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  :root { color-scheme: dark; }
+  body { width: 340px; margin: 0; padding: 14px 16px 16px; background: #16181d; color: #e6e8eb;
+         font: 13px/1.5 "Segoe UI", "Microsoft YaHei", system-ui, sans-serif; }
+  h1 { font-size: 13px; margin: 0 0 10px; font-weight: 600; letter-spacing: .3px; color: #f2f4f7; }
+  .row { display: flex; align-items: center; gap: 8px; margin: 6px 0; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: #a40e26; box-shadow: 0 0 8px #a40e2666; flex: none; }
+  .dot.on { background: #1a7f37; box-shadow: 0 0 8px #1a7f3766; }
+  .k { color: #8b939e; flex: none; }
+  .v { color: #e6e8eb; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .btns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 12px 0 8px; }
+  button { padding: 7px 8px; border-radius: 6px; border: 1px solid #2c313a; background: #1e2128;
+           color: #dfe3e8; font-size: 12px; cursor: pointer; font-family: inherit; }
+  button:hover { background: #262a33; border-color: #3a404b; }
+  button.primary { border-color: #2f6f3f; background: #1b2a1f; color: #b9e6c6; }
+  pre { margin: 8px 0 0; padding: 8px; background: #0f1115; border: 1px solid #23262d; border-radius: 6px;
+        font: 11px/1.45 Consolas, monospace; color: #9fb3c8; max-height: 190px; overflow: auto;
+        white-space: pre-wrap; word-break: break-all; }
+  .hint { color: #6f7883; font-size: 11px; margin-top: 8px; line-height: 1.5; }
+</style>
+</head>
+<body>
+  <h1>Kitten4 Agent Bridge</h1>
+  <div class="row"><span class="dot" id="dot"></span><span class="v" id="connText">未连接</span></div>
+  <div class="row"><span class="k">桥</span><span class="v" id="wsUrl">-</span></div>
+  <div class="row"><span class="k">标签</span><span class="v" id="tabText">-</span></div>
+  <div class="row"><span class="k">CDP</span><span class="v" id="cdpText">-</span></div>
+  <div class="btns">
+    <button id="btnReconnect">重连桥</button>
+    <button id="btnOpen">打开 Kitten4</button>
+    <button id="btnTest" class="primary">自检</button>
+    <button id="btnDetach">解除调试</button>
+  </div>
+  <pre id="out">等待操作…</pre>
+  <div class="hint">先在本机启动桥：<br><code>python bridge/kitten_bridge.py</code></div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# 统一换行，避免 Windows/Linux 交叉污染
+* text=auto eol=lf
+
+# 批处理需保留 CRLF，否则 cmd 解析出错
+*.bat text eol=crlf
+
+# 二进制
+*.png binary
+*.jpg binary
+*.ico binary
+*.zip binary
