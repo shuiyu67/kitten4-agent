@@ -1,0 +1,6666 @@
+{
+ "logic_empty": {
+  "in": [],
+  "f": [
+   {
+    "n": "BOOL",
+    "cls": "t",
+    "v": ""
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "math_number": {
+  "in": [],
+  "f": [
+   {
+    "n": "NUM",
+    "cls": "t",
+    "v": "0"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "text": {
+  "in": [],
+  "f": [
+   {
+    "n": "TEXT",
+    "cls": "t",
+    "v": ""
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "multiline_text": {
+  "in": [],
+  "f": [
+   {
+    "n": "TEXT",
+    "cls": "t",
+    "v": ""
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "default_value": {
+  "in": [],
+  "f": [
+   {
+    "n": "TEXT",
+    "cls": "t",
+    "v": "0"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "SHADOW": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "LOGIC_SHADOW": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "start_on_click": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": false,
+  "output": false
+ },
+ "start_on_click_2": {
+  "in": [],
+  "f": [],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "on_running_group_activated": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": false,
+  "output": false
+ },
+ "self_listen": {
+  "in": [
+   {
+    "n": "message",
+    "t": "in",
+    "check": [
+     "String",
+     "Boolean",
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "self_broadcast": {
+  "in": [
+   {
+    "n": "message",
+    "t": "in",
+    "check": [
+     "String",
+     "Boolean",
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_broadcast_and_wait": {
+  "in": [
+   {
+    "n": "message",
+    "t": "in",
+    "check": [
+     "String",
+     "Boolean",
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "when": {
+  "in": [
+   {
+    "n": "condition",
+    "t": "in",
+    "check": [
+     "Boolean"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "terminate": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": true,
+  "output": false
+ },
+ "repeat_forever": {
+  "in": [],
+  "f": [],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "repeat_n_times": {
+  "in": [
+   {
+    "n": "times",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "repeat_forever_until": {
+  "in": [
+   {
+    "n": "condition",
+    "t": "in",
+    "check": [
+     "Boolean"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "break": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "warp": {
+  "in": [],
+  "f": [],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "wait": {
+  "in": [
+   {
+    "n": "time",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "wait_until": {
+  "in": [
+   {
+    "n": "condition",
+    "t": "in",
+    "check": [
+     "Boolean"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "destruct": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "controls_if": {
+  "in": [
+   {
+    "n": "IF0",
+    "t": "in",
+    "check": [
+     "Boolean"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "ADD_ELSE_IF",
+    "cls": "t",
+    "v": ""
+   }
+  ],
+  "st": [
+   {
+    "n": "DO0",
+    "t": "st"
+   }
+  ],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "get_time": {
+  "in": [],
+  "f": [
+   {
+    "n": "op",
+    "cls": "t",
+    "v": "year",
+    "opt": [
+     "year",
+     "month",
+     "date",
+     "week",
+     "week_num",
+     "hour",
+     "minute",
+     "second"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_timer": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "reset_timer": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "random": {
+  "in": [
+   {
+    "n": "a",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "b",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "divisible_by": {
+  "in": [
+   {
+    "n": "NUMBER_TO_CHECK",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "DIVISOR",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "calculate": {
+  "in": [
+   {
+    "n": "input",
+    "t": "in",
+    "check": [
+     "String",
+     "Number",
+     "Boolean"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "math_arithmetic": {
+  "in": [
+   {
+    "n": "A",
+    "t": "in",
+    "check": [
+     "Number",
+     "String",
+     "Boolean",
+     "Array"
+    ]
+   },
+   {
+    "n": "B",
+    "t": "in",
+    "check": [
+     "Number",
+     "String",
+     "Boolean",
+     "Array"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "OP",
+    "cls": "t",
+    "v": "ADD",
+    "opt": [
+     "ADD",
+     "MINUS",
+     "MULTIPLY",
+     "DIVIDE",
+     "POWER"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "math_single": {
+  "in": [
+   {
+    "n": "NUM",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "OP",
+    "cls": "t",
+    "v": "ROOT",
+    "opt": [
+     "ROOT",
+     "ABS",
+     "NEG",
+     "LN",
+     "LOG10",
+     "EXP",
+     "POW10"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "math_round": {
+  "in": [
+   {
+    "n": "NUM",
+    "t": "in"
+   }
+  ],
+  "f": [
+   {
+    "n": "OP",
+    "cls": "t",
+    "v": "ROUND",
+    "opt": [
+     "ROUND",
+     "ROUNDUP",
+     "ROUNDDOWN"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "math_modulo": {
+  "in": [
+   {
+    "n": "DIVIDEND",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "DIVISOR",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "math_number_property": {
+  "in": [
+   {
+    "n": "NUMBER_TO_CHECK",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "PROPERTY",
+    "cls": "t",
+    "v": "EVEN",
+    "opt": [
+     "EVEN",
+     "ODD",
+     "PRIME",
+     "WHOLE",
+     "POSITIVE",
+     "NEGATIVE"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "math_trig": {
+  "in": [
+   {
+    "n": "NUM",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "OP",
+    "cls": "t",
+    "v": "SIN",
+    "opt": [
+     "SIN",
+     "COS",
+     "TAN",
+     "ASIN",
+     "ACOS",
+     "ATAN"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "logic_negate": {
+  "in": [
+   {
+    "n": "BOOL",
+    "t": "in",
+    "check": [
+     "Boolean"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "logic_boolean": {
+  "in": [],
+  "f": [
+   {
+    "n": "BOOL",
+    "cls": "t",
+    "v": "TRUE",
+    "opt": [
+     "TRUE",
+     "FALSE"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "logic_compare": {
+  "in": [
+   {
+    "n": "A",
+    "t": "in",
+    "check": [
+     "Number",
+     "String",
+     "Boolean",
+     "Array"
+    ]
+   },
+   {
+    "n": "B",
+    "t": "in",
+    "check": [
+     "Number",
+     "String",
+     "Boolean",
+     "Array"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "OP",
+    "cls": "t",
+    "v": "EQ",
+    "opt": [
+     "EQ",
+     "NEQ",
+     "LT",
+     "LTE",
+     "GT",
+     "GTE"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "logic_operation": {
+  "in": [
+   {
+    "n": "A",
+    "t": "in",
+    "check": [
+     "Boolean"
+    ]
+   },
+   {
+    "n": "B",
+    "t": "in",
+    "check": [
+     "Boolean"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "OP",
+    "cls": "t",
+    "v": "AND",
+    "opt": [
+     "AND",
+     "OR"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "text_select": {
+  "in": [
+   {
+    "n": "string",
+    "t": "in",
+    "check": [
+     "String",
+     "Number",
+     "Boolean"
+    ]
+   },
+   {
+    "n": "char_start_index",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "char_end_index",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "text_length": {
+  "in": [
+   {
+    "n": "VALUE",
+    "t": "in",
+    "check": [
+     "String",
+     "Number",
+     "Boolean"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "text_contain": {
+  "in": [
+   {
+    "n": "TEXT1",
+    "t": "in",
+    "check": [
+     "String",
+     "Number",
+     "Boolean"
+    ]
+   },
+   {
+    "n": "TEXT2",
+    "t": "in",
+    "check": [
+     "String",
+     "Number",
+     "Boolean"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "text_split": {
+  "in": [
+   {
+    "n": "TEXT_TO_SPLIT",
+    "t": "in",
+    "check": [
+     "String",
+     "Number",
+     "Boolean"
+    ]
+   },
+   {
+    "n": "SPLIT_TEXT",
+    "t": "in",
+    "check": [
+     "String",
+     "Number",
+     "Boolean"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "text_join": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "color_picker": {
+  "in": [],
+  "f": [
+   {
+    "n": "COLOR_PALETTE",
+    "cls": "t",
+    "v": "#E8308C"
+   },
+   {
+    "n": "BUTTON",
+    "cls": "t",
+    "v": ""
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "set_entity_show_hide": {
+  "error": "Cannot read properties of undefined (reading 'time')"
+ },
+ "cloud_lists_delete": {
+  "in": [
+   {
+    "n": "INDEX",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "VAR",
+    "cls": "t",
+    "v": "?"
+   },
+   {
+    "n": "TYPE",
+    "cls": "t",
+    "v": "nth",
+    "opt": [
+     "nth",
+     "last",
+     "all"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "cloud_lists_replace": {
+  "in": [
+   {
+    "n": "INDEX",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "VALUE",
+    "t": "in"
+   }
+  ],
+  "f": [
+   {
+    "n": "VAR",
+    "cls": "t",
+    "v": "?"
+   },
+   {
+    "n": "TYPE",
+    "cls": "t",
+    "v": "nth",
+    "opt": [
+     "nth",
+     "last"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "cloud_lists_get_value": {
+  "in": [
+   {
+    "n": "INDEX",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "VAR",
+    "cls": "t",
+    "v": "?"
+   },
+   {
+    "n": "TYPE",
+    "cls": "t",
+    "v": "nth",
+    "opt": [
+     "nth",
+     "last"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "variables_get": {
+  "in": [],
+  "f": [
+   {
+    "n": "VAR",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "lists_delete": {
+  "in": [
+   {
+    "n": "VAR",
+    "t": "in",
+    "check": [
+     "Array"
+    ]
+   },
+   {
+    "n": "INDEX",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "TYPE",
+    "cls": "t",
+    "v": "first",
+    "opt": [
+     "first",
+     "last",
+     "all"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "lists_replace": {
+  "in": [
+   {
+    "n": "VAR",
+    "t": "in",
+    "check": [
+     "Array"
+    ]
+   },
+   {
+    "n": "INDEX",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "VALUE",
+    "t": "in"
+   }
+  ],
+  "f": [
+   {
+    "n": "TYPE",
+    "cls": "t",
+    "v": "first",
+    "opt": [
+     "first",
+     "last"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "lists_get_value": {
+  "in": [
+   {
+    "n": "VAR",
+    "t": "in",
+    "check": [
+     "Array"
+    ]
+   },
+   {
+    "n": "INDEX",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "TYPE",
+    "cls": "t",
+    "v": "first",
+    "opt": [
+     "first",
+     "last"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "set_scene_transition": {
+  "in": [],
+  "f": [
+   {
+    "n": "direction",
+    "cls": "t",
+    "v": "up",
+    "opt": [
+     "up",
+     "down",
+     "left",
+     "right"
+    ]
+   },
+   {
+    "n": "transition",
+    "cls": "t",
+    "v": "slide",
+    "opt": [
+     "slide",
+     "bounce",
+     "fadeInOut",
+     "distrot",
+     "none"
+    ]
+   },
+   {
+    "n": "icon",
+    "cls": "t",
+    "v": ""
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "bump": {
+  "in": [],
+  "f": [
+   {
+    "n": "sprite1",
+    "cls": "t",
+    "v": "__self"
+   },
+   {
+    "n": "sprite2",
+    "cls": "t",
+    "v": "a6a2046b-27b2-418e-b88d-30c8070a05b9",
+    "opt": [
+     "__mouse"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "bump_into_color": {
+  "in": [],
+  "f": [
+   {
+    "n": "sprite",
+    "cls": "t",
+    "v": "__self"
+   },
+   {
+    "n": "color",
+    "cls": "t",
+    "v": "#cc66cc"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "wood_block_set": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "wood_block_get": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "midimusic_column_tag": {
+  "in": [
+   {
+    "n": "midimusic",
+    "t": "in",
+    "check": [
+     "String",
+     "Number"
+    ]
+   },
+   {
+    "n": "INDEX",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "TYPE",
+    "cls": "t",
+    "v": "note",
+    "opt": [
+     "note",
+     "beat"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "self_go_forward": {
+  "in": [
+   {
+    "n": "steps",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_rotate": {
+  "in": [
+   {
+    "n": "degrees",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_rotate_around": {
+  "in": [
+   {
+    "n": "degrees",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "sprite",
+    "cls": "t",
+    "v": "a6a2046b-27b2-418e-b88d-30c8070a05b9"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_shake": {
+  "in": [
+   {
+    "n": "time",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_bounce_off_edge": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_point_towards": {
+  "in": [
+   {
+    "n": "degrees",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_face_to": {
+  "in": [],
+  "f": [
+   {
+    "n": "sprite",
+    "cls": "t",
+    "v": "__mouse"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_move_to": {
+  "in": [
+   {
+    "n": "x",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "y",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_move_specify": {
+  "in": [],
+  "f": [
+   {
+    "n": "target",
+    "cls": "t",
+    "v": "__pointer"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_set_position": {
+  "in": [
+   {
+    "n": "value",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "coordinary",
+    "cls": "t",
+    "v": "x",
+    "opt": [
+     "x",
+     "y"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_change_coordinate": {
+  "in": [
+   {
+    "n": "value",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "coordinary",
+    "cls": "t",
+    "v": "x",
+    "opt": [
+     "x",
+     "y"
+    ]
+   },
+   {
+    "n": "increase",
+    "cls": "t",
+    "v": "increase",
+    "opt": [
+     "increase",
+     "decrease"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_glide_to": {
+  "in": [
+   {
+    "n": "time",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "x",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "y",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_glide_coordinate": {
+  "in": [
+   {
+    "n": "time",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "value",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "coordinary",
+    "cls": "t",
+    "v": "x",
+    "opt": [
+     "x",
+     "y"
+    ]
+   },
+   {
+    "n": "increase",
+    "cls": "t",
+    "v": "increase",
+    "opt": [
+     "increase",
+     "decrease"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_set_draggable": {
+  "in": [],
+  "f": [
+   {
+    "n": "draggable",
+    "cls": "t",
+    "v": "1",
+    "opt": [
+     "1",
+     "0"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_set_rotation_type": {
+  "in": [],
+  "f": [
+   {
+    "n": "rotation_type",
+    "cls": "t",
+    "v": "0",
+    "opt": [
+     "0",
+     "1",
+     "2"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_set_role_camp": {
+  "in": [],
+  "f": [
+   {
+    "n": "role_camp",
+    "cls": "t",
+    "v": "camp_red",
+    "opt": [
+     "camp_red",
+     "camp_yellow",
+     "camp_blue",
+     "no_camp"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_change_position": {
+  "in": [
+   {
+    "n": "value",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "coordinary",
+    "cls": "t",
+    "v": "x",
+    "opt": [
+     "x",
+     "y"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_glide_position": {
+  "in": [
+   {
+    "n": "time",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "value",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "coordinary",
+    "cls": "t",
+    "v": "x",
+    "opt": [
+     "x",
+     "y"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "incompatible_block": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "incompatible_output_block": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "get_running_device": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "check_running_device": {
+  "in": [],
+  "f": [
+   {
+    "n": "device",
+    "cls": "t",
+    "v": "mobile",
+    "opt": [
+     "mobile",
+     "computer",
+     "tablet"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_excel": {
+  "in": [
+   {
+    "n": "index",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "file",
+    "cls": "t",
+    "v": "?"
+   },
+   {
+    "n": "direction",
+    "cls": "t",
+    "v": "column",
+    "opt": [
+     "column",
+     "row"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "set_input_tensor": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_output_tensor": {
+  "in": [
+   {
+    "n": "output",
+    "t": "in",
+    "check": [
+     "Array"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_layer": {
+  "in": [],
+  "f": [
+   {
+    "n": "name",
+    "cls": "t",
+    "v": "__add_model",
+    "opt": [
+     "?"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "ml_train": {
+  "in": [],
+  "f": [
+   {
+    "n": "name",
+    "cls": "t",
+    "v": "__add_model",
+    "opt": [
+     "?"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "ml_predict": {
+  "in": [],
+  "f": [
+   {
+    "n": "name",
+    "cls": "t",
+    "v": "__add_model",
+    "opt": [
+     "?"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "ml_result": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "ml_probability": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "ai_lab_predict_classification": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "ai_lab_predict_confidence": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "ai_lab_classify": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "ai_lab_add_data": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "auto_player_on_ai_ready": {
+  "in": [],
+  "f": [],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "auto_player_set_action": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "auto_player_actor_die": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "auto_player_actor_is_dead": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "auto_player_set_feature": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "auto_player_make_decision": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "auto_player_record_score_and_delete_actor": {
+  "in": [],
+  "f": [
+   {
+    "n": "val_name",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": true,
+  "output": false
+ },
+ "auto_player_init_new_model": {
+  "in": [
+   {
+    "n": "input",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "output",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "model_name",
+    "cls": "t",
+    "v": "?",
+    "opt": [
+     "?"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "auto_player_use_model_unsupervised": {
+  "in": [],
+  "f": [
+   {
+    "n": "actor_num",
+    "cls": "t",
+    "v": "5",
+    "opt": [
+     "5",
+     "10",
+     "20",
+     "50",
+     "100"
+    ]
+   },
+   {
+    "n": "model_name",
+    "cls": "t",
+    "v": "?",
+    "opt": [
+     "?"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "auto_player_use_model_supervised": {
+  "in": [],
+  "f": [
+   {
+    "n": "model_name",
+    "cls": "t",
+    "v": "?",
+    "opt": [
+     "?"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "auto_player_record_features_for_action": {
+  "in": [],
+  "f": [
+   {
+    "n": "procedure_name",
+    "cls": "t",
+    "v": "auto_player_no_action"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "auto_player_run_game_ai": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "auto_player_train_save_restart": {
+  "in": [],
+  "f": [
+   {
+    "n": "algorithm_name",
+    "cls": "t",
+    "v": "evolution",
+    "opt": [
+     "evolution",
+     "backPropagation"
+    ]
+   },
+   {
+    "n": "model_name",
+    "cls": "t",
+    "v": "?",
+    "opt": [
+     "?"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": true,
+  "output": false
+ },
+ "procedures_dropdown": {
+  "in": [],
+  "f": [
+   {
+    "n": "procedure_name",
+    "cls": "t",
+    "v": "auto_player_no_action"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_current_costume": {
+  "in": [],
+  "f": [
+   {
+    "n": "style_id",
+    "cls": "t",
+    "v": "85b970e6-f5f9-4c10-bae6-192e2a19d499"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "set_costume": {
+  "in": [
+   {
+    "n": "index",
+    "t": "in",
+    "check": [
+     "Number",
+     "String"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_prev_next_style": {
+  "in": [],
+  "f": [
+   {
+    "n": "prev_or_next",
+    "cls": "t",
+    "v": "next",
+    "opt": [
+     "next",
+     "prev"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_appear": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_disappear": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_gradually_show_hide": {
+  "in": [
+   {
+    "n": "time",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "is_show",
+    "cls": "t",
+    "v": "hide",
+    "opt": [
+     "hide",
+     "show"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "create_stage_dialog": {
+  "in": [
+   {
+    "n": "text",
+    "t": "in",
+    "check": [
+     "Number",
+     "String",
+     "Boolean",
+     "Array"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "actor",
+    "cls": "t",
+    "v": "__self"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_dialog_wait": {
+  "in": [
+   {
+    "n": "text",
+    "t": "in",
+    "check": [
+     "Number",
+     "String",
+     "Boolean"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "type",
+    "cls": "t",
+    "v": "say",
+    "opt": [
+     "say",
+     "think"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_dialog": {
+  "in": [
+   {
+    "n": "text",
+    "t": "in",
+    "check": [
+     "Number",
+     "String",
+     "Boolean"
+    ]
+   },
+   {
+    "n": "time",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "type",
+    "cls": "t",
+    "v": "say",
+    "opt": [
+     "say",
+     "think"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_ask": {
+  "in": [
+   {
+    "n": "text",
+    "t": "in",
+    "check": [
+     "Number",
+     "String",
+     "Boolean"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "get_answer": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "ask_and_choose": {
+  "in": [
+   {
+    "n": "question",
+    "t": "in",
+    "check": [
+     "Number",
+     "String",
+     "Boolean"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "get_choice_or_index": {
+  "in": [],
+  "f": [
+   {
+    "n": "type",
+    "cls": "t",
+    "v": "select_content",
+    "opt": [
+     "select_content",
+     "select_index"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "translate": {
+  "in": [
+   {
+    "n": "text",
+    "t": "in",
+    "check": [
+     "Number",
+     "String",
+     "Boolean"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "language",
+    "cls": "t",
+    "v": "english",
+    "opt": [
+     "english",
+     "chinese",
+     "classical_chinese",
+     "french",
+     "spanish",
+     "japanese"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "translate_result": {
+  "in": [
+   {
+    "n": "text",
+    "t": "in",
+    "check": [
+     "Number",
+     "String",
+     "Boolean"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "language",
+    "cls": "t",
+    "v": "english",
+    "opt": [
+     "english",
+     "chinese",
+     "classical_chinese",
+     "french",
+     "spanish",
+     "japanese"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "set_scale": {
+  "in": [
+   {
+    "n": "scale",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_change_scale_2": {
+  "in": [
+   {
+    "n": "scale",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "increase",
+    "cls": "t",
+    "v": "increase",
+    "opt": [
+     "increase",
+     "decrease"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_width_height_scale": {
+  "in": [
+   {
+    "n": "value",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "type",
+    "cls": "t",
+    "v": "width",
+    "opt": [
+     "width",
+     "height"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "add_width_height_scale_2": {
+  "in": [
+   {
+    "n": "value",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "type",
+    "cls": "t",
+    "v": "width",
+    "opt": [
+     "width",
+     "height"
+    ]
+   },
+   {
+    "n": "increase",
+    "cls": "t",
+    "v": "increase",
+    "opt": [
+     "increase",
+     "decrease"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_set_effect_2": {
+  "in": [
+   {
+    "n": "val",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "scope",
+    "cls": "t",
+    "v": "0",
+    "opt": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_change_effect_3": {
+  "in": [
+   {
+    "n": "steps",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "scope",
+    "cls": "t",
+    "v": "0",
+    "opt": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ]
+   },
+   {
+    "n": "increase",
+    "cls": "t",
+    "v": "increase",
+    "opt": [
+     "increase",
+     "decrease"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_clear_effects": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_theatre_layer": {
+  "in": [],
+  "f": [
+   {
+    "n": "layer",
+    "cls": "t",
+    "v": "peak",
+    "opt": [
+     "peak",
+     "bottom",
+     "previous_level",
+     "next_level"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_flip": {
+  "in": [],
+  "f": [
+   {
+    "n": "options",
+    "cls": "t",
+    "v": "0",
+    "opt": [
+     "0",
+     "1"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "add_width_height_scale": {
+  "in": [
+   {
+    "n": "value",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "type",
+    "cls": "t",
+    "v": "width",
+    "opt": [
+     "width",
+     "height"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_set_effect": {
+  "in": [
+   {
+    "n": "val",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "scope",
+    "cls": "t",
+    "v": "0",
+    "opt": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_change_effect": {
+  "in": [
+   {
+    "n": "steps",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "scope",
+    "cls": "t",
+    "v": "0",
+    "opt": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_change_effect_2": {
+  "in": [
+   {
+    "n": "steps",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "scope",
+    "cls": "t",
+    "v": "0",
+    "opt": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_top": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_change_layer": {
+  "in": [
+   {
+    "n": "n",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_costume_by_id": {
+  "error": "Block \"set_costume_by_id\": Message does not reference all 1 arg(s). Massage: %{B"
+ },
+ "set_costume_by_index": {
+  "in": [
+   {
+    "n": "index",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_next_style": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_gradually_appear": {
+  "in": [
+   {
+    "n": "time",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_gradually_disappear": {
+  "in": [
+   {
+    "n": "time",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "get_choice": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_choice_index": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "show_stage_dialog": {
+  "in": [
+   {
+    "n": "text",
+    "t": "in",
+    "check": [
+     "Number",
+     "String",
+     "Boolean",
+     "Array"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_change_scale": {
+  "in": [
+   {
+    "n": "scale",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_change_size": {
+  "error": "Block \"self_change_size\": Message does not reference all 2 arg(s). Massage: %{BK"
+ },
+ "get_audios": {
+  "in": [],
+  "f": [
+   {
+    "n": "sound_id",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_whole_audios": {
+  "in": [],
+  "f": [
+   {
+    "n": "sound_id",
+    "cls": "t",
+    "v": "all"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "play_audio_2": {
+  "in": [
+   {
+    "n": "audio",
+    "t": "in",
+    "check": [
+     "String",
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "play_audio_and_wait_2": {
+  "in": [
+   {
+    "n": "audio",
+    "t": "in",
+    "check": [
+     "String",
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_volume_or_rate_2": {
+  "in": [
+   {
+    "n": "audio",
+    "t": "in",
+    "check": [
+     "String",
+     "Number"
+    ]
+   },
+   {
+    "n": "audio_value",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "audio_key",
+    "cls": "t",
+    "v": "volume",
+    "opt": [
+     "volume",
+     "rate"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "change_volume_or_rate_2": {
+  "in": [
+   {
+    "n": "audio",
+    "t": "in",
+    "check": [
+     "String",
+     "Number"
+    ]
+   },
+   {
+    "n": "audio_value",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "audio_key",
+    "cls": "t",
+    "v": "volume",
+    "opt": [
+     "volume",
+     "rate"
+    ]
+   },
+   {
+    "n": "increase",
+    "cls": "t",
+    "v": "increase",
+    "opt": [
+     "increase",
+     "decrease"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "midi_wait": {
+  "in": [
+   {
+    "n": "beats",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "midi_get": {
+  "in": [],
+  "f": [
+   {
+    "n": "midi",
+    "cls": "t",
+    "v": "0"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "midi_play_note": {
+  "in": [
+   {
+    "n": "beats",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "note",
+    "cls": "t",
+    "v": "0"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "midi_play_num_note": {
+  "in": [
+   {
+    "n": "num_note",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "beats",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "stop_audio_2": {
+  "in": [
+   {
+    "n": "audio",
+    "t": "in",
+    "check": [
+     "String",
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "play_words_audio": {
+  "in": [
+   {
+    "n": "text",
+    "t": "in",
+    "check": [
+     "Number",
+     "String",
+     "Boolean"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "play_words_audio_wait": {
+  "in": [
+   {
+    "n": "text",
+    "t": "in",
+    "check": [
+     "Number",
+     "String",
+     "Boolean"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_ask_record": {
+  "in": [
+   {
+    "n": "TEXT",
+    "t": "in",
+    "check": [
+     "Number",
+     "String",
+     "Boolean"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "play_ask_record": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_speaking_language": {
+  "in": [],
+  "f": [
+   {
+    "n": "language",
+    "cls": "t",
+    "v": "english",
+    "opt": [
+     "english",
+     "chinese",
+     "french",
+     "spanish",
+     "japanese"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "stop_all_audios": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "play_audio": {
+  "in": [],
+  "f": [
+   {
+    "n": "audio",
+    "cls": "t",
+    "v": "nothing"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "play_audio_and_wait": {
+  "in": [],
+  "f": [
+   {
+    "n": "audio",
+    "cls": "t",
+    "v": "nothing"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_volume_or_rate": {
+  "in": [
+   {
+    "n": "audio_value",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "audio",
+    "cls": "t",
+    "v": "nothing"
+   },
+   {
+    "n": "audio_key",
+    "cls": "t",
+    "v": "volume",
+    "opt": [
+     "volume",
+     "rate"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "change_volume_or_rate": {
+  "in": [
+   {
+    "n": "audio_value",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "audio",
+    "cls": "t",
+    "v": "nothing"
+   },
+   {
+    "n": "audio_key",
+    "cls": "t",
+    "v": "volume",
+    "opt": [
+     "volume",
+     "rate"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_camera_status": {
+  "in": [],
+  "f": [
+   {
+    "n": "status",
+    "cls": "t",
+    "v": "true",
+    "opt": [
+     "true",
+     "false"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_camera_opcity": {
+  "in": [
+   {
+    "n": "opcity",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "get_camera_data": {
+  "in": [],
+  "f": [
+   {
+    "n": "target",
+    "cls": "t",
+    "v": "__self"
+   },
+   {
+    "n": "action_type",
+    "cls": "t",
+    "v": "motion",
+    "opt": [
+     "motion",
+     "direction"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "turn_on_the_qrcode_camera": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "turn_on_the_camera": {
+  "in": [],
+  "f": [
+   {
+    "n": "scan_type",
+    "cls": "t",
+    "v": "qr_code",
+    "opt": [
+     "qr_code"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "display_recognition_result": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "get_recognition_result": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "start_as_a_mirror": {
+  "in": [],
+  "f": [],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "mirror": {
+  "in": [],
+  "f": [
+   {
+    "n": "sprite",
+    "cls": "t",
+    "v": "__self"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "dispose": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "dispose_clone": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "get_current_clone_index": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_clone_num": {
+  "in": [],
+  "f": [
+   {
+    "n": "sprite",
+    "cls": "t",
+    "v": "__self"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_clone_index_property": {
+  "in": [
+   {
+    "n": "index",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "sprite",
+    "cls": "t",
+    "v": "__self"
+   },
+   {
+    "n": "attribute",
+    "cls": "t",
+    "v": "0",
+    "opt": [
+     "0",
+     "1",
+     "2",
+     "4"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "cloud_lists_get": {
+  "in": [],
+  "f": [
+   {
+    "n": "VAR",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "cloud_lists_append": {
+  "in": [
+   {
+    "n": "VALUE",
+    "t": "in",
+    "check": [
+     "String",
+     "Number",
+     "Boolean",
+     "Array"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "VAR",
+    "cls": "t",
+    "v": "?"
+   },
+   {
+    "n": "POS",
+    "cls": "t",
+    "v": "last",
+    "opt": [
+     "last",
+     "first"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "cloud_lists_insert_value": {
+  "in": [
+   {
+    "n": "VALUE",
+    "t": "in",
+    "check": [
+     "String",
+     "Number",
+     "Boolean",
+     "Array"
+    ]
+   },
+   {
+    "n": "INDEX",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "VAR",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "cloud_lists_length": {
+  "in": [],
+  "f": [
+   {
+    "n": "VAR",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "cloud_lists_is_exist": {
+  "in": [
+   {
+    "n": "VALUE",
+    "t": "in"
+   }
+  ],
+  "f": [
+   {
+    "n": "VAR",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "cloud_lists_index_of": {
+  "in": [
+   {
+    "n": "VALUE",
+    "t": "in"
+   }
+  ],
+  "f": [
+   {
+    "n": "VAR",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "show_hide_cloud_list": {
+  "in": [],
+  "f": [
+   {
+    "n": "FUNC",
+    "cls": "t",
+    "v": "show",
+    "opt": [
+     "show",
+     "hide"
+    ]
+   },
+   {
+    "n": "VAR",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "cloud_variables_get": {
+  "in": [],
+  "f": [
+   {
+    "n": "VAR",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "cloud_variables_set": {
+  "in": [
+   {
+    "n": "VALUE",
+    "t": "in",
+    "check": [
+     "Number",
+     "String",
+     "Boolean",
+     "Array"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "VAR",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "change_cloud_variable": {
+  "in": [
+   {
+    "n": "n",
+    "t": "in",
+    "check": [
+     "Number",
+     "String",
+     "Boolean",
+     "Array"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "valname",
+    "cls": "t",
+    "v": "?"
+   },
+   {
+    "n": "method",
+    "cls": "t",
+    "v": "increase",
+    "opt": [
+     "increase",
+     "decrease"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "show_hide_cloud_variable": {
+  "in": [],
+  "f": [
+   {
+    "n": "FUNC",
+    "cls": "t",
+    "v": "show",
+    "opt": [
+     "show",
+     "hide"
+    ]
+   },
+   {
+    "n": "VAR",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "username_get": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "user_id_get": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "connected_users_get": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "show_ranking": {
+  "in": [],
+  "f": [
+   {
+    "n": "VAR",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "hide_ranking": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "is_ranking_show_hide": {
+  "in": [],
+  "f": [
+   {
+    "n": "VAL",
+    "cls": "t",
+    "v": "show",
+    "opt": [
+     "show",
+     "hide"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "capture_or_upload_face_pic": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "get_face_age": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_emotion": {
+  "in": [],
+  "f": [
+   {
+    "n": "emotion",
+    "cls": "t",
+    "v": "happy",
+    "opt": [
+     "happy",
+     "fear",
+     "angry",
+     "disgust",
+     "sad",
+     "surprise",
+     "neutral",
+     "pouty",
+     "grimace"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_gender": {
+  "in": [],
+  "f": [
+   {
+    "n": "gender",
+    "cls": "t",
+    "v": "male",
+    "opt": [
+     "male",
+     "female"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_face_shape_result": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_face_shape": {
+  "in": [],
+  "f": [
+   {
+    "n": "face_shape",
+    "cls": "t",
+    "v": "square",
+    "opt": [
+     "square",
+     "triangle",
+     "oval",
+     "heart",
+     "round"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_glasses": {
+  "in": [],
+  "f": [
+   {
+    "n": "glasses",
+    "cls": "t",
+    "v": "sun",
+    "opt": [
+     "sun",
+     "common",
+     "none"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_emotion_result": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "stop": {
+  "in": [],
+  "f": [
+   {
+    "n": "scope",
+    "cls": "t",
+    "v": "0",
+    "opt": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "restart": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": true,
+  "output": false
+ },
+ "tell": {
+  "in": [],
+  "f": [
+   {
+    "n": "sprite",
+    "cls": "t",
+    "v": "a6a2046b-27b2-418e-b88d-30c8070a05b9"
+   }
+  ],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "sync_tell": {
+  "in": [],
+  "f": [
+   {
+    "n": "sprite",
+    "cls": "t",
+    "v": "a6a2046b-27b2-418e-b88d-30c8070a05b9"
+   }
+  ],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "clone": {
+  "in": [
+   {
+    "n": "x",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "y",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "sprite",
+    "cls": "t",
+    "v": "a6a2046b-27b2-418e-b88d-30c8070a05b9"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "variables_set": {
+  "in": [
+   {
+    "n": "VALUE",
+    "t": "in",
+    "check": [
+     "Number",
+     "String",
+     "Boolean",
+     "Array"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "VAR",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "change_variable": {
+  "in": [
+   {
+    "n": "n",
+    "t": "in",
+    "check": [
+     "Number",
+     "String",
+     "Boolean",
+     "Array"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "valname",
+    "cls": "t",
+    "v": "?"
+   },
+   {
+    "n": "method",
+    "cls": "t",
+    "v": "increase",
+    "opt": [
+     "increase",
+     "decrease"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "show_hide_variable": {
+  "in": [],
+  "f": [
+   {
+    "n": "FUNC",
+    "cls": "t",
+    "v": "show",
+    "opt": [
+     "show",
+     "hide"
+    ]
+   },
+   {
+    "n": "VAR",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "lists_get": {
+  "in": [],
+  "f": [
+   {
+    "n": "VAR",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "lists_append": {
+  "in": [
+   {
+    "n": "VALUE",
+    "t": "in",
+    "check": [
+     "String",
+     "Number",
+     "Boolean",
+     "Array"
+    ]
+   },
+   {
+    "n": "VAR",
+    "t": "in",
+    "check": [
+     "Array"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "lists_insert_value": {
+  "in": [
+   {
+    "n": "VALUE",
+    "t": "in"
+   },
+   {
+    "n": "VAR",
+    "t": "in",
+    "check": [
+     "Array"
+    ]
+   },
+   {
+    "n": "INDEX",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "lists_copy": {
+  "in": [
+   {
+    "n": "VALUE",
+    "t": "in",
+    "check": [
+     "Array"
+    ]
+   },
+   {
+    "n": "TARGET",
+    "t": "in",
+    "check": [
+     "Array"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "lists_length": {
+  "in": [
+   {
+    "n": "VAR",
+    "t": "in",
+    "check": [
+     "Array"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "lists_index_of": {
+  "in": [
+   {
+    "n": "VAR",
+    "t": "in",
+    "check": [
+     "Array"
+    ]
+   },
+   {
+    "n": "VALUE",
+    "t": "in"
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "lists_is_exist": {
+  "in": [
+   {
+    "n": "VAR",
+    "t": "in",
+    "check": [
+     "Array"
+    ]
+   },
+   {
+    "n": "VALUE",
+    "t": "in"
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "show_hide_list": {
+  "in": [],
+  "f": [
+   {
+    "n": "FUNC",
+    "cls": "t",
+    "v": "show",
+    "opt": [
+     "show",
+     "hide"
+    ]
+   },
+   {
+    "n": "VAR",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "hide_variable": {
+  "in": [],
+  "f": [
+   {
+    "n": "valname",
+    "cls": "t",
+    "v": "__add_variable"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "show_variable": {
+  "in": [],
+  "f": [
+   {
+    "n": "valname",
+    "cls": "t",
+    "v": "__add_variable"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "sprite_on_tap": {
+  "in": [],
+  "f": [
+   {
+    "n": "actor",
+    "cls": "t",
+    "v": "__self",
+    "opt": [
+     "__self",
+     "__scene"
+    ]
+   },
+   {
+    "n": "type",
+    "cls": "t",
+    "v": "mouse_click",
+    "opt": [
+     "mouse_click",
+     "mouse_down",
+     "mouse_up"
+    ]
+   }
+  ],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "on_keydown": {
+  "in": [],
+  "f": [
+   {
+    "n": "key_event_type",
+    "cls": "t",
+    "v": "down",
+    "opt": [
+     "down",
+     "up"
+    ]
+   },
+   {
+    "n": "key",
+    "cls": "t",
+    "v": "65",
+    "opt": [
+     "65",
+     "66",
+     "67",
+     "68",
+     "69",
+     "70",
+     "71",
+     "72",
+     "73",
+     "74",
+     "75",
+     "76",
+     "77",
+     "78",
+     "79",
+     "80",
+     "81",
+     "82",
+     "83",
+     "84",
+     "85",
+     "86",
+     "87",
+     "88",
+     "89",
+     "90",
+     "48",
+     "49",
+     "50",
+     "51",
+     "52",
+     "53",
+     "54",
+     "55",
+     "56",
+     "57",
+     "38",
+     "40",
+     "39",
+     "37"
+    ]
+   }
+  ],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "broadcast_input": {
+  "in": [],
+  "f": [
+   {
+    "n": "MESSAGE",
+    "cls": "t",
+    "v": "Hi"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_current_scene": {
+  "in": [],
+  "f": [
+   {
+    "n": "scene",
+    "cls": "t",
+    "v": "b5e60282-a2d1-478b-802d-a30e77d67e6b"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "switch_to_screen": {
+  "in": [
+   {
+    "n": "screen",
+    "t": "in",
+    "check": [
+     "String",
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "backdrop_on_change": {
+  "in": [],
+  "f": [
+   {
+    "n": "sprite",
+    "cls": "t",
+    "v": "b5e60282-a2d1-478b-802d-a30e77d67e6b"
+   }
+  ],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "set_scene": {
+  "in": [],
+  "f": [
+   {
+    "n": "scene",
+    "cls": "t",
+    "v": "b5e60282-a2d1-478b-802d-a30e77d67e6b"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_scene_by_index": {
+  "in": [
+   {
+    "n": "index",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_on_tap": {
+  "in": [],
+  "f": [
+   {
+    "n": "type",
+    "cls": "t",
+    "v": "mouse_click",
+    "opt": [
+     "mouse_click",
+     "mouse_down",
+     "mouse_up"
+    ]
+   }
+  ],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "self_ask_listen": {
+  "in": [
+   {
+    "n": "text",
+    "t": "in",
+    "check": [
+     "Number",
+     "String",
+     "Boolean"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "lang",
+    "cls": "t",
+    "v": "zh-hans",
+    "opt": [
+     "zh-hans",
+     "en"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "get_voice_answer": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "voice_recognition": {
+  "in": [],
+  "f": [
+   {
+    "n": "lang",
+    "cls": "t",
+    "v": "zh-hans",
+    "opt": [
+     "zh-hans",
+     "en"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "on_shake": {
+  "in": [],
+  "f": [],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "on_swipe": {
+  "in": [],
+  "f": [
+   {
+    "n": "type",
+    "cls": "t",
+    "v": "up",
+    "opt": [
+     "up",
+     "down",
+     "left",
+     "right"
+    ]
+   }
+  ],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "on_tilt": {
+  "in": [],
+  "f": [
+   {
+    "n": "type",
+    "cls": "t",
+    "v": "up",
+    "opt": [
+     "up",
+     "down",
+     "left",
+     "right"
+    ]
+   }
+  ],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "get_orientation": {
+  "in": [],
+  "f": [
+   {
+    "n": "axis",
+    "cls": "t",
+    "v": "X",
+    "opt": [
+     "X",
+     "Y"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "shock_for_n_times": {
+  "in": [
+   {
+    "n": "times",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "shock_duration": {
+  "in": [
+   {
+    "n": "duration",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "shadow_number": {
+  "in": [
+   {
+    "n": "VALUE",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "shadow_text": {
+  "in": [
+   {
+    "n": "VALUE",
+    "t": "in",
+    "check": [
+     "String"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "convert_type": {
+  "in": [
+   {
+    "n": "original_value",
+    "t": "in",
+    "check": [
+     "String",
+     "Number",
+     "Array",
+     "Boolean"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "type",
+    "cls": "t",
+    "v": "number",
+    "opt": [
+     "number",
+     "string",
+     "boolean"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "text_select_changeable": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "self_pen_down": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_pen_up": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "clear_drawing": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_set_pen_color": {
+  "in": [],
+  "f": [
+   {
+    "n": "color",
+    "cls": "t",
+    "v": "#cc66cc"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_set_pen_color_property": {
+  "in": [
+   {
+    "n": "val",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "scope",
+    "cls": "t",
+    "v": "hue",
+    "opt": [
+     "hue",
+     "saturation",
+     "brightness",
+     "alpha"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_change_pen_color_property_2": {
+  "in": [
+   {
+    "n": "steps",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "scope",
+    "cls": "t",
+    "v": "hue",
+    "opt": [
+     "hue",
+     "saturation",
+     "brightness",
+     "alpha"
+    ]
+   },
+   {
+    "n": "increase",
+    "cls": "t",
+    "v": "increase",
+    "opt": [
+     "increase",
+     "decrease"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_set_pen_size": {
+  "in": [
+   {
+    "n": "size",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_change_pen_size_2": {
+  "in": [
+   {
+    "n": "steps",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "increase",
+    "cls": "t",
+    "v": "increase",
+    "opt": [
+     "increase",
+     "decrease"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "image_stamp": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "stamp": {
+  "in": [
+   {
+    "n": "text",
+    "t": "in"
+   },
+   {
+    "n": "size",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "align",
+    "cls": "t",
+    "v": "center",
+    "opt": [
+     "center",
+     "right",
+     "left"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_fill_style": {
+  "in": [],
+  "f": [
+   {
+    "n": "color",
+    "cls": "t",
+    "v": "#cc66cc"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_pen_path": {
+  "in": [],
+  "f": [
+   {
+    "n": "point",
+    "cls": "t",
+    "v": "start_point",
+    "opt": [
+     "start_point",
+     "end_point"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_layer_with_pen": {
+  "in": [],
+  "f": [
+   {
+    "n": "position",
+    "cls": "t",
+    "v": "below",
+    "opt": [
+     "below",
+     "above"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_change_pen_shade": {
+  "in": [
+   {
+    "n": "steps",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_change_pen_size": {
+  "in": [
+   {
+    "n": "steps",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_change_pen_color_property": {
+  "in": [
+   {
+    "n": "steps",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "scope",
+    "cls": "t",
+    "v": "hue",
+    "opt": [
+     "hue",
+     "saturation",
+     "brightness",
+     "alpha"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "pen_begin_path": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "pen_close_path": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_enable_physics": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_disable_physics": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_actor_as": {
+  "in": [],
+  "f": [
+   {
+    "n": "physics_body_type",
+    "cls": "t",
+    "v": "attend_physics_world",
+    "opt": [
+     "attend_physics_world",
+     "exit_physics_world"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "allow_rotate": {
+  "in": [],
+  "f": [
+   {
+    "n": "allow",
+    "cls": "t",
+    "v": "1",
+    "opt": [
+     "1",
+     "0"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_gravity": {
+  "in": [
+   {
+    "n": "value",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "dir",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_gravity_by_orientation": {
+  "in": [
+   {
+    "n": "value",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_set_boundary": {
+  "in": [],
+  "f": [
+   {
+    "n": "physics_bound_type",
+    "cls": "t",
+    "v": "not_bound",
+    "opt": [
+     "not_bound",
+     "all_bounds",
+     "bottom_bound",
+     "left_right_bottom_bounds"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_set_mass": {
+  "in": [
+   {
+    "n": "mass",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_set_density": {
+  "in": [
+   {
+    "n": "density",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_set_friction": {
+  "in": [
+   {
+    "n": "friction",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_set_restitution": {
+  "in": [
+   {
+    "n": "restitution",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_texture": {
+  "in": [],
+  "f": [
+   {
+    "n": "texture_type",
+    "cls": "t",
+    "v": "origin",
+    "opt": [
+     "origin",
+     "iron",
+     "wood",
+     "elastic"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "get_physics_property": {
+  "in": [],
+  "f": [
+   {
+    "n": "sprite",
+    "cls": "t",
+    "v": "__self"
+   },
+   {
+    "n": "attribute",
+    "cls": "t",
+    "v": "speed",
+    "opt": [
+     "speed",
+     "density",
+     "mass",
+     "friction",
+     "restitution"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "set_velocity": {
+  "in": [
+   {
+    "n": "value",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "dir",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_velocity_by_vector": {
+  "in": [
+   {
+    "n": "x_axis",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "y_axis",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_force": {
+  "in": [
+   {
+    "n": "value",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "dir",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_force_by_vector": {
+  "in": [
+   {
+    "n": "x_axis",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "y_axis",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_set_air_friction": {
+  "in": [
+   {
+    "n": "air_friction",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_enable_angle_constraint": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_set_gravity": {
+  "in": [
+   {
+    "n": "x",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "y",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "self_set_static_friction": {
+  "in": [
+   {
+    "n": "friction",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "mouse_down": {
+  "in": [],
+  "f": [
+   {
+    "n": "mouse_event_type",
+    "cls": "t",
+    "v": "down",
+    "opt": [
+     "down",
+     "click",
+     "up"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "check_key": {
+  "in": [],
+  "f": [
+   {
+    "n": "key_event_type",
+    "cls": "t",
+    "v": "down",
+    "opt": [
+     "down",
+     "up"
+    ]
+   },
+   {
+    "n": "key",
+    "cls": "t",
+    "v": "65",
+    "opt": [
+     "65",
+     "66",
+     "67",
+     "68",
+     "69",
+     "70",
+     "71",
+     "72",
+     "73",
+     "74",
+     "75",
+     "76",
+     "77",
+     "78",
+     "79",
+     "80",
+     "81",
+     "82",
+     "83",
+     "84",
+     "85",
+     "86",
+     "87",
+     "88",
+     "89",
+     "90",
+     "48",
+     "49",
+     "50",
+     "51",
+     "52",
+     "53",
+     "54",
+     "55",
+     "56",
+     "57",
+     "38",
+     "40",
+     "39",
+     "37"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "self_out_of_boundary": {
+  "in": [],
+  "f": [
+   {
+    "n": "boundary",
+    "cls": "t",
+    "v": "0",
+    "opt": [
+     "0",
+     "1",
+     "4",
+     "2",
+     "3"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_sensing_current_scene": {
+  "in": [],
+  "f": [
+   {
+    "n": "scene",
+    "cls": "t",
+    "v": "b5e60282-a2d1-478b-802d-a30e77d67e6b"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "check_screen": {
+  "in": [
+   {
+    "n": "screen",
+    "t": "in",
+    "check": [
+     "String",
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "is_stay",
+    "cls": "t",
+    "v": "false",
+    "opt": [
+     "false",
+     "true"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "check_hidden": {
+  "in": [],
+  "f": [
+   {
+    "n": "actor",
+    "cls": "t",
+    "v": "__self"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_3": {
+  "in": [],
+  "f": [
+   {
+    "n": "sprite",
+    "cls": "t",
+    "v": "__self"
+   },
+   {
+    "n": "attribute",
+    "cls": "t",
+    "v": "0",
+    "opt": [
+     "0",
+     "1",
+     "2",
+     "4"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "self_distance_to": {
+  "in": [],
+  "f": [
+   {
+    "n": "sprite",
+    "cls": "t",
+    "v": "__mouse"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_mouse_info": {
+  "in": [],
+  "f": [
+   {
+    "n": "position",
+    "cls": "t",
+    "v": "x",
+    "opt": [
+     "x",
+     "y"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_stage_info": {
+  "in": [],
+  "f": [
+   {
+    "n": "info",
+    "cls": "t",
+    "v": "width",
+    "opt": [
+     "width",
+     "height"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "set_timer_state": {
+  "in": [],
+  "f": [
+   {
+    "n": "actions",
+    "cls": "t",
+    "v": "start",
+    "opt": [
+     "start",
+     "stop",
+     "reset"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "show_hide_timer": {
+  "in": [],
+  "f": [
+   {
+    "n": "state",
+    "cls": "t",
+    "v": "show",
+    "opt": [
+     "show",
+     "hide"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "enable_voice_detection": {
+  "in": [],
+  "f": [
+   {
+    "n": "state",
+    "cls": "t",
+    "v": "open",
+    "opt": [
+     "open",
+     "close"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "get_voice_volume": {
+  "in": [],
+  "f": [],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "check_sence": {
+  "in": [
+   {
+    "n": "index",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "options",
+    "cls": "t",
+    "v": "false",
+    "opt": [
+     "false",
+     "true"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get": {
+  "in": [],
+  "f": [
+   {
+    "n": "sprite",
+    "cls": "t",
+    "v": "__self"
+   },
+   {
+    "n": "attribute",
+    "cls": "t",
+    "v": "0",
+    "opt": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_2": {
+  "in": [],
+  "f": [
+   {
+    "n": "sprite",
+    "cls": "t",
+    "v": "__self"
+   },
+   {
+    "n": "attribute",
+    "cls": "t",
+    "v": "0",
+    "opt": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "play_video_until_end": {
+  "in": [],
+  "f": [
+   {
+    "n": "video",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "play_video": {
+  "in": [],
+  "f": [
+   {
+    "n": "video",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "continue_pause_video": {
+  "in": [],
+  "f": [
+   {
+    "n": "option",
+    "cls": "t",
+    "v": "continue",
+    "opt": [
+     "continue",
+     "pause"
+    ]
+   },
+   {
+    "n": "video",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "show_hide_video": {
+  "in": [],
+  "f": [
+   {
+    "n": "display",
+    "cls": "t",
+    "v": "show",
+    "opt": [
+     "show",
+     "hide"
+    ]
+   },
+   {
+    "n": "video",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "get_midis": {
+  "in": [],
+  "f": [
+   {
+    "n": "midimusic_id",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_whole_midis": {
+  "in": [],
+  "f": [
+   {
+    "n": "midimusic_id",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_any_midis": {
+  "in": [],
+  "f": [
+   {
+    "n": "midimusic_id",
+    "cls": "t",
+    "v": "?"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_notes": {
+  "in": [],
+  "f": [
+   {
+    "n": "note",
+    "cls": "t",
+    "v": "C3",
+    "opt": [
+     "C3",
+     "D3",
+     "E3",
+     "F3",
+     "G3",
+     "A3",
+     "B3",
+     "C4",
+     "D4",
+     "E4",
+     "F4",
+     "G4",
+     "A4",
+     "B4",
+     "C5",
+     "D5",
+     "E5",
+     "F5",
+     "G5",
+     "A5",
+     "B5",
+     "C6"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "on_midimusic_play_note": {
+  "in": [
+   {
+    "n": "midimusic",
+    "t": "in",
+    "check": [
+     "String",
+     "Number"
+    ]
+   },
+   {
+    "n": "note",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "on_midimusic_play_columns": {
+  "in": [
+   {
+    "n": "midimusic",
+    "t": "in",
+    "check": [
+     "String",
+     "Number"
+    ]
+   },
+   {
+    "n": "column_num",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "play_midimusic": {
+  "in": [
+   {
+    "n": "midimusic",
+    "t": "in",
+    "check": [
+     "String",
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "play_midimusic_till_end": {
+  "in": [
+   {
+    "n": "midimusic",
+    "t": "in",
+    "check": [
+     "String",
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "stop_midimusic": {
+  "in": [
+   {
+    "n": "midimusic",
+    "t": "in",
+    "check": [
+     "String",
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_midimusic_instrument": {
+  "in": [
+   {
+    "n": "midimusic",
+    "t": "in",
+    "check": [
+     "String",
+     "Number"
+    ]
+   }
+  ],
+  "f": [
+   {
+    "n": "instrument",
+    "cls": "t",
+    "v": "electric",
+    "opt": [
+     "electric",
+     "piano",
+     "guitar",
+     "game",
+     "dream",
+     "joker"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "set_midimusic_speed": {
+  "in": [
+   {
+    "n": "speed",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "play_midimusic_column": {
+  "in": [
+   {
+    "n": "midimusic",
+    "t": "in",
+    "check": [
+     "String",
+     "Number"
+    ]
+   },
+   {
+    "n": "FROM",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "physics2_enable_force": {
+  "in": [],
+  "f": [
+   {
+    "n": "is_enable",
+    "cls": "t",
+    "v": "true",
+    "opt": [
+     "true",
+     "false"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "physics2_set_actor_as": {
+  "in": [],
+  "f": [
+   {
+    "n": "physics_body_type",
+    "cls": "t",
+    "v": "attend_physics_world",
+    "opt": [
+     "attend_physics_world",
+     "exit_physics_world"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "physics2_forbid_bump_with": {
+  "in": [],
+  "f": [
+   {
+    "n": "sprite",
+    "cls": "t",
+    "v": "a6a2046b-27b2-418e-b88d-30c8070a05b9"
+   },
+   {
+    "n": "is_bump",
+    "cls": "t",
+    "v": "false",
+    "opt": [
+     "false",
+     "true"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "physics2_allow_rotate": {
+  "in": [],
+  "f": [
+   {
+    "n": "is_allow",
+    "cls": "t",
+    "v": "true",
+    "opt": [
+     "true",
+     "false"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "physics2_set_gravity": {
+  "in": [
+   {
+    "n": "value",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "dir",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "physics2_set_boundary": {
+  "in": [],
+  "f": [
+   {
+    "n": "physics_bound_type",
+    "cls": "t",
+    "v": "not_bound",
+    "opt": [
+     "not_bound",
+     "all_bounds",
+     "bottom_bound",
+     "left_right_bottom_bounds"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "physics2_set_mass": {
+  "in": [
+   {
+    "n": "mass",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "physics2_set_resilience": {
+  "in": [
+   {
+    "n": "restitution",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "physics2_set_roughness": {
+  "in": [
+   {
+    "n": "friction",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "physics2_get_property": {
+  "in": [],
+  "f": [
+   {
+    "n": "sprite",
+    "cls": "t",
+    "v": "__self"
+   },
+   {
+    "n": "property",
+    "cls": "t",
+    "v": "speed",
+    "opt": [
+     "speed",
+     "speed_dir",
+     "mass",
+     "restitution",
+     "friction",
+     "flexibility"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "physics2_set_speed": {
+  "in": [
+   {
+    "n": "value",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "dir",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "physics2_set_force": {
+  "in": [
+   {
+    "n": "value",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "dir",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "physics2_set_force_in_time": {
+  "in": [
+   {
+    "n": "time",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "value",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   },
+   {
+    "n": "dir",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "physics2_set_texture": {
+  "in": [],
+  "f": [
+   {
+    "n": "texture_type",
+    "cls": "t",
+    "v": "hard",
+    "opt": [
+     "hard",
+     "soft"
+    ]
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "physics2_set_flexibility": {
+  "in": [
+   {
+    "n": "value",
+    "t": "in",
+    "check": [
+     "Number"
+    ]
+   }
+  ],
+  "f": [],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "controller_shadow": {
+  "in": [],
+  "f": [
+   {
+    "n": "NUM",
+    "cls": "t",
+    "v": "0"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "on_mobile_slide": {
+  "in": [],
+  "f": [
+   {
+    "n": "mobile",
+    "cls": "t",
+    "v": "mobile_1"
+   },
+   {
+    "n": "type",
+    "cls": "t",
+    "v": "up",
+    "opt": [
+     "up",
+     "down",
+     "left",
+     "right"
+    ]
+   }
+  ],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "on_mobile_slope": {
+  "in": [],
+  "f": [
+   {
+    "n": "mobile",
+    "cls": "t",
+    "v": "mobile_1"
+   },
+   {
+    "n": "type",
+    "cls": "t",
+    "v": "up",
+    "opt": [
+     "up",
+     "down",
+     "left",
+     "right"
+    ]
+   }
+  ],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "on_mobile_click_btn": {
+  "in": [],
+  "f": [
+   {
+    "n": "mobile",
+    "cls": "t",
+    "v": "mobile_1"
+   },
+   {
+    "n": "btn_event_type",
+    "cls": "t",
+    "v": "click",
+    "opt": [
+     "click",
+     "keydown",
+     "keyup"
+    ]
+   },
+   {
+    "n": "type",
+    "cls": "t",
+    "v": "A",
+    "opt": [
+     "A",
+     "B",
+     "X",
+     "Y"
+    ]
+   }
+  ],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "on_mobile_shake": {
+  "in": [],
+  "f": [
+   {
+    "n": "mobile",
+    "cls": "t",
+    "v": "mobile_1"
+   }
+  ],
+  "st": [
+   {
+    "n": "DO",
+    "t": "st"
+   }
+  ],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "get_mobile_slope_value": {
+  "in": [],
+  "f": [
+   {
+    "n": "mobile",
+    "cls": "t",
+    "v": "mobile_1"
+   },
+   {
+    "n": "coordinate",
+    "cls": "t",
+    "v": "x",
+    "opt": [
+     "x",
+     "y",
+     "z"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "get_mobile_rocker_value": {
+  "in": [],
+  "f": [
+   {
+    "n": "mobile",
+    "cls": "t",
+    "v": "mobile_1"
+   },
+   {
+    "n": "coordinate",
+    "cls": "t",
+    "v": "x",
+    "opt": [
+     "x",
+     "y"
+    ]
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "mobile_vibrate": {
+  "in": [],
+  "f": [
+   {
+    "n": "mobile",
+    "cls": "t",
+    "v": "mobile_1"
+   }
+  ],
+  "st": [],
+  "next": true,
+  "prev": true,
+  "output": false
+ },
+ "procedures_2_defnoreturn": {
+  "in": [],
+  "f": [
+   {
+    "n": "NAME",
+    "cls": "t",
+    "v": "函数"
+   }
+  ],
+  "st": [
+   {
+    "n": "STACK",
+    "t": "st"
+   }
+  ],
+  "next": false,
+  "prev": false,
+  "output": false
+ },
+ "procedures_2_stable_parameter": {
+  "in": [],
+  "f": [
+   {
+    "n": "param_name",
+    "cls": "t",
+    "v": ""
+   },
+   {
+    "n": "param_default_value",
+    "cls": "t",
+    "v": ""
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ },
+ "procedures_2_return_value": {
+  "in": [
+   {
+    "n": "VALUE",
+    "t": "in"
+   }
+  ],
+  "f": [
+   {
+    "n": "REMOVE_MUTATOR",
+    "cls": "t",
+    "v": ""
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": true,
+  "output": false
+ },
+ "procedures_2_callreturn": {
+  "error": "Error"
+ },
+ "procedures_2_callnoreturn": {
+  "error": "Error"
+ },
+ "procedures_2_parameter": {
+  "in": [],
+  "f": [
+   {
+    "n": "param_name",
+    "cls": "t",
+    "v": "x"
+   }
+  ],
+  "st": [],
+  "next": false,
+  "prev": false,
+  "output": true
+ }
+}

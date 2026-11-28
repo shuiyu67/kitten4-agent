@@ -1,0 +1,24 @@
+# 实测产物与本地运行痕迹，不进仓库
+probe/
+_shots/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 日志与运行时标记
+*.log
+*.flag
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 浏览器 profile（体积巨大，含登录态，绝不能提交）
+edge_live/
+edge_profile/
